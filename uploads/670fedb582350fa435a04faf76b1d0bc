@@ -1,0 +1,5 @@
+productId,name,price,category
+101,Shirt,20,Clothing
+102,Shoes,-5,Footwear
+103,,50,Electronics
+104,Laptop,abc,Electronics
